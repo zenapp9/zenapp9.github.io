@@ -4,11 +4,12 @@
     "enabled": true,
     "freeActions": 2,
     "showEvery": 3,
-    "cooldownSeconds": 30
+    "cooldownSeconds": 30,
+    "resetAfterHours": 24
   },
   "rewarded": {
-    "enabled": false,
-    "unlockMode": "permanent",
-    "adFreeMinutes": 0
+    "enabled": true,
+    "unlockMode": "timed",
+    "adFreeMinutes": 10
   }
 }
