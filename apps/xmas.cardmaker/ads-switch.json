@@ -1,0 +1,4 @@
+{
+  "interstitial": { "enabled": true },
+  "rewarded": { "enabled": true }
+}
